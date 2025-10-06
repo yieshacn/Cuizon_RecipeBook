@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tvAppTitle"
+        android:text="Recipe Book"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="8dp"
+        tools:ignore="HardcodedText" />
+
+    <!-- RecyclerView (takes available vertical space) -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvRecipes"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <!-- EditText for title -->
+    <EditText
+        android:id="@+id/etTitle"
+        android:hint="Recipe Title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:padding="8dp"
+        android:inputType="text"
+        android:importantForAutofill="no"
+        tools:ignore="HardcodedText" />
+
+
+
+    <!-- EditText for description -->
+    <EditText
+        android:id="@+id/etDescription"
+        android:hint="Recipe Description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:inputType="textMultiLine"
+        android:minLines="2"
+        android:padding="8dp"
+        android:importantForAutofill="no"
+        tools:ignore="HardcodedText" />
+
+
+
+    <!-- Buttons side-by-side -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingTop="8dp">
+
+        <Button
+            android:id="@+id/btnAddSavory"
+            android:text="ADD SAVORY"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            tools:ignore="HardcodedText,ButtonStyle" />
+
+
+        <Button
+            android:id="@+id/btnAddSweet"
+            android:text="ADD SWEET"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            tools:ignore="HardcodedText,ButtonStyle" />
+
+    </LinearLayout>
+</LinearLayout>
